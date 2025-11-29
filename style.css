@@ -1,0 +1,83 @@
+body{
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: 'Outfit', sans-serif;
+}
+
+:root {
+    /* CRITICAL: Define the black color used in the border and shadow */
+    --black: hsl(0, 0%, 7%);
+    --yellow: #F4D25A;
+    /* ... other variables ... */
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4D25A;
+}
+
+.card{
+    background-color: white;
+    padding: 1rem 0.5rem;
+    margin: 5rem 0rem;
+    width: 350px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border: 1px solid var(--black);
+    box-shadow: 8px 8px 0px 0px var(--black); 
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover,
+.card:focus-within { 
+    box-shadow: 12px 12px 0px 0px var(--black); 
+    transform: translate(-4px, -4px); 
+    cursor: pointer;
+}
+
+.description{
+    padding: 0rem 1rem;
+}
+
+.image-area{
+    text-align: center;
+}
+
+.image-area img{
+    border-radius: 10px;
+    /* display: block; */
+}
+
+.description p{
+    font-size: 16px;
+}
+
+.description h3 h2{
+    font-weight: bolder;
+}
+
+.description h3{
+    border: 1px solid #F4D25A;
+    width: 90px;
+    background-color: #F4D25A;
+    padding: 0rem 1rem;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
